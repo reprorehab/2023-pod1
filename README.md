@@ -1,9 +1,10 @@
-# ReproRehab2023_POD1_Playground
-This is a repository prepared for ReproRehab2023 POD1 learners.
+# ReproRehab 2023 — Pod 1
 
-To learn more about ReproRehab, please visit www.reprorehab.usc.edu.
+> **Archived Cohort (2023–2024):** This repository preserves the ReproRehab 2023 Pod 1 Bootcamp materials and TA project (`reprorehab/2023-pod1`). For active cohorts, visit the **[ReproRehab Portal](https://reprorehab.github.io/)**. For shared 2022–2024 Bootcamp modules, see the **[ReproRehab Bootcamp Archive](https://reprorehab.github.io/bootcamp-archive/)** ([GitHub repository](https://github.com/reprorehab/bootcamp-archive)).
 
-There's also a GitHub repository: github.com/reprorehab/reprorehab2023
+This repository was prepared for ReproRehab 2023 Pod 1 learners.
+
+To learn more about ReproRehab, visit [reprorehab.usc.edu](https://www.reprorehab.usc.edu) or the [ReproRehab Portal](https://reprorehab.github.io/).
 
 POD1 focused on learning how to use MATLAB for your research. 
 Here's a list of materials presented and discussed over the 7 weeks. 
@@ -104,3 +105,16 @@ This tutorial is prepared using MATLAB's Live Scripts (.mlx). Subtopics are:
 
 All questions related to each week's content or activity will be directed to
 Devin Austin (austid@udel.edu) or Jinseok Oh (joh@chla.usc.edu)
+
+---
+
+## TA Project: Devin and Duncan
+
+- [`ta-projects/devin-and-duncan/`](ta-projects/devin-and-duncan/) — 2023 TA project scripts and notebooks in MATLAB and Python (`Live Scripts/` and `Main Scripts/`).
+
+---
+
+## License
+
+Unless otherwise noted, materials in this repository are licensed under [CC-BY-4.0](LICENSE).
+
